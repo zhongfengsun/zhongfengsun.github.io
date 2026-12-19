@@ -1,0 +1,21 @@
+Digital signal of a bird singing
+
+Access (In Matlab)
+    load('Bird4_1_1_2.mat');  or  audioread('Bird4_1_1_2.wav');
+  
+Size
+    10,000 by 1
+
+Sampling Rate
+    Fs=48kHz
+    
+Source
+    The signal was sampled by Zhong-Feng Sun at July 13, 2023,  which is the sound of an unkwon Bird in WuTong Moutain(ShenZhen).
+
+Note
+    This signal was first used in [1]. You are free to use this signal  for research purposes. All publications which use this signal should cite the reference [1].
+
+Reference:
+[1] Z. F. Sun, N. Meng, Y.B. Zhao, Sparse descent subspace-Newton thresholding algorithm for sparse optimization problems,  submitted to Appl. Math. Lett., 2026.
+
+
