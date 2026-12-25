@@ -16,6 +16,6 @@ Note
     This signal was first used in [1]. You are free to use this signal  for research purposes. All publications which use this signal should cite the reference [1].
 
 Reference:
-[1] Z. F. Sun, N. Meng, Y.B. Zhao, Sparse descent subspace-Newton thresholding algorithm for sparse optimization problems,  submitted to Appl. Math. Lett., 2026.
+[1] Z. F. Sun, N. Meng, Y.B. Zhao, Sparse descent subspace-Newton thresholding algorithm for sparse optimization problems,  accepted by Appl. Math. Lett., 2026.
 
 
